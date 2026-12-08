@@ -1,24 +1,51 @@
-# **AML Hand Gesture Calculator – Project Description**
+# AI Hand Gesture Calculator
 
-The **AML Hand Gesture Calculator** is an AI and Machine Learning-based application that allows users to perform mathematical calculations using simple hand gestures instead of a traditional keyboard or physical calculator. The main objective of this project is to make calculations more interactive, innovative, and user-friendly by using computer vision and hand gesture recognition technology.
+AI based hand gesture calculator using Python, OpenCV and MediaPipe.
 
-This project uses a webcam to capture real-time hand movements and recognize different finger positions and gestures. With the help of machine learning and computer vision libraries such as OpenCV and MediaPipe, the system detects and tracks hand landmarks to identify specific gestures. Each recognized gesture is assigned a particular numerical value or mathematical operation, allowing users to perform calculations by moving their fingers in front of the camera.
+## Features
 
-The calculator supports basic arithmetic operations such as addition, subtraction, multiplication, and division. Users can select numbers and mathematical operators through predefined hand gestures. Once the required numbers and operators are selected, the system processes the input and displays the calculated result on the screen.
+- Real-time hand gesture detection
+- Mathematical operations using fingers
+- Webcam-based control
+- AI hand tracking
 
-The application provides a simple and interactive graphical user interface (GUI), making it easy for users to understand and operate. It eliminates the need for physical contact with a keyboard or calculator and provides a touchless calculation experience. The system can be useful in educational environments, smart classrooms, presentations, and situations where hands-free interaction is preferred.
+## Libraries Used
 
-The project focuses on combining Artificial Intelligence, Machine Learning, and Computer Vision to create a practical real-world application. It also demonstrates how gesture recognition technology can improve human-computer interaction.
+- OpenCV
+- MediaPipe
+- NumPy
+- PyAutoGUI
 
-**Key Features:**
+## Run Project
 
-- Real-time hand detection and tracking.
-- Finger and hand gesture recognition.
-- Touchless number selection.
-- Addition, subtraction, multiplication, and division.
-- Automatic calculation and result display.
-- Webcam-based interaction.
-- Simple and user-friendly interface.
-- AI-powered gesture recognition.
+```bash
+python main.py
+```
 
-In conclusion, the AML Hand Gesture Calculator is an innovative project that demonstrates the practical use of AI and machine learning in everyday applications. It provides a modern, interactive, and efficient way to perform mathematical calculations using natural hand movements.
+## Hand Gesture Operations
+
+| Gesture | Operation |
+|----------|-----------|
+| Index + Thumb | + Addition |
+| 2 Fingers + Thumb | - Subtraction |
+| 3 Fingers + Thumb | * Multiplication |
+| 4 Fingers + Thumb | / Division |
+| 1 Finger and 4 Fingers | = Equal |
+
+## How It Works
+
+1. Webcam captures hand.
+2. MediaPipe detects fingers.
+3. Finger combinations are matched.
+4. Calculator operation is performed.
+
+## Project Output
+### Addition Operation
+![Output](Image/1.png)
+![Output](Image/2.png)
+![Output](Image/3.png)
+![Output](Image/4.png)
+
+## Author
+
+Vedika Dhamale
