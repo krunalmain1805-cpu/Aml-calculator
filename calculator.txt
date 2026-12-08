@@ -4,10 +4,10 @@
 git --version
 
 2. Set Git username
-git config --global user.name "Vedika Dhamale"
+git config --global user.name ""
 
 3. Set Git email
-git config --global user.email "YOUR_EMAIL@example.com"
+git config --global user.email ""
 
 4. Verify Git email
 git config --global user.email
