@@ -1,0 +1,198 @@
+
+
+1. Check Git version
+git --version
+
+2. Set Git username
+git config --global user.name "Vedika Dhamale"
+
+3. Set Git email
+git config --global user.email "YOUR_EMAIL@example.com"
+
+4. Verify Git email
+git config --global user.email
+
+5. Verify Git username
+git config --global user.name
+
+6. Create project folder
+mkdir fitpulse
+
+7. Enter project folder
+cd fitpulse
+
+8. Initialize Git repository
+git init
+
+9. Rename current branch to main
+git branch -M main
+
+10. Check repository status
+git status
+
+11. List all files, including hidden files (Windows CMD)
+dir /a
+
+12. Display README.md content (Windows CMD)
+type README.md
+
+13. Add README.md and .gitignore to staging
+git add README.md .gitignore
+
+14. Commit README.md and .gitignore
+git commit -m "FP-101: add README and .gitignore"
+
+15. Add plans.html to staging
+git add plans.html
+
+16. Commit plans.html
+git commit -m "FP-101: add plans.html"
+
+17. View compact commit history
+git log --oneline
+
+18. Add GitHub remote repository
+git remote add origin https://github.com/YOUR_USERNAME/fitpulse.git
+
+19. Verify remote URL
+git remote -v
+
+20. Push main branch and set upstream
+git push -u origin main
+
+============================================================
+FP-102 – FEATURE BRANCH, PULL REQUEST AND MERGE
+============================================================
+
+1. Switch to main branch
+git checkout main
+
+2. Update local main from GitHub
+git pull origin main
+
+3. Create and switch to feature branch
+git checkout -b feature/yearly-plan
+
+Alternative command:
+git switch -c feature/yearly-plan
+
+4. List local branches
+git branch
+
+5. Check working tree status
+git status
+
+6. Add edited plans.html
+git add plans.html
+
+7. Commit yearly plan change
+git commit -m "FP-102: add yearly plan"
+
+8. Push feature branch and set upstream
+git push -u origin feature/yearly-plan
+
+9. Switch back to main
+git switch main
+
+10. Pull latest main branch
+git pull origin main
+
+11. Delete local feature branch after merge
+git branch -d feature/yearly-plan
+
+12. Delete remote feature branch after merge
+git push origin --delete feature/yearly-plan
+
+13. View commit history with graph
+git log --oneline --graph --all
+
+============================================================
+FP-103 – GITHUB ACTIONS CI WORKFLOW
+============================================================
+
+A. Create workflow folder (Windows CMD)
+mkdir .github\workflows
+
+B. Check GitHub folder
+dir .github
+
+C. Check workflow file
+dir .github\workflows
+
+D. Create this file in VS Code:
+.github\workflows\fitpulse-ci.yml
+
+E. After writing and saving the YAML workflow, add it to Git:
+git add .github/workflows/fitpulse-ci.yml
+
+F. Commit workflow
+git commit -m "FP-103: add CI workflow"
+
+G. Push workflow to GitHub
+git push
+
+H. Rename plans.html to test the failing CI check
+git mv plans.html old-plans.html
+
+I. Commit the failure-test change
+git commit -m "FP-103: test failing check"
+
+J. Push the rename to GitHub
+git push
+
+K. Restore the original filename
+git mv old-plans.html plans.html
+
+L. Commit the restored filename
+git commit -m "FP-103: restore plans.html"
+
+M. Push the restored file to GitHub
+git push
+
+============================================================
+OTHER USEFUL COMMANDS FROM THE PRACTICAL
+============================================================
+
+Check current branch and status:
+git status
+
+List branches:
+git branch
+
+Show configured remote repositories:
+git remote -v
+
+Show commit history:
+git log --oneline
+
+Show commit history as a graph:
+git log --oneline --graph --all
+
+Switch to main:
+git checkout main
+
+Alternative switch command:
+git switch main
+
+Pull latest changes from main:
+git pull origin main
+
+Push current branch:
+git push
+
+Push a branch and set upstream:
+git push -u origin BRANCH_NAME
+
+Delete local branch:
+git branch -d BRANCH_NAME
+
+Delete remote branch:
+git push origin --delete BRANCH_NAME
+
+Rename/move a tracked file:
+git mv OLD_FILENAME NEW_FILENAME
+
+
+11. git commit -m "FP-103: restore plans.html"
+12. git push
+
